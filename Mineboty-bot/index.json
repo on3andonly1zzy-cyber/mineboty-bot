@@ -1,0 +1,10 @@
+const { mineboty } = require("mineboty");
+
+mineboty({
+  ip: "Suidheuwels.aternos.me",
+  port: 17329,
+  name: "HiiiiGuys",
+  version: "1.20.4",  // match your server
+  auth: "offline",
+  loginmsg: "ana bot"
+});
